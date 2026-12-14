@@ -23,6 +23,8 @@ export default [
             "fra1.digitaloceanspaces.com",
             "dev.josacdn.net",
             "assets.josacdn.net",
+            // local minio, for previewing uploads in development
+            "localhost:9000",
           ],
           "media-src": [
             "'self'",
@@ -32,6 +34,8 @@ export default [
             "fra1.digitaloceanspaces.com",
             "dev.josacdn.net",
             "assets.josacdn.net",
+            // local minio, for previewing uploads in development
+            "localhost:9000",
           ],
           upgradeInsecureRequests: null,
         },

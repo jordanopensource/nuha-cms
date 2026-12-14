@@ -11,6 +11,8 @@ export default ({ env }) => ({
         },
         region: env("S3_REGION"),
         endpoint: env("S3_ENDPOINT"),
+        // Local minio serves buckets as a path (host:9000/bucket/key)
+        forcePathStyle: env.bool("S3_FORCE_PATH_STYLE", false),
         params: {
           Bucket: env("S3_BUCKET"),
         },
